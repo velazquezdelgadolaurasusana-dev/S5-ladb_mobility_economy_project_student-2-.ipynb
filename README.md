@@ -21,8 +21,11 @@ Abre el archivo .ipynb en GitHub
 Haz clic en Open in Colab
 
 📘 **Cómo reproducir el análisis**
+
 Abre notebooks/S5-ladb_mobility_economy_project_student-2-.ipynb
+
 Ejecuta las celdas en orden
+
 El notebook carga automáticamente el dataset desde /data/ o desde un enlace público (según corresponda)
 
 🧠 **Objetivo del análisis**
